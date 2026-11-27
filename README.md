@@ -70,17 +70,11 @@
 
 ## 🧠 5-Agent Autonomous Pipeline Architecture
 
-Unlike single-prompt wrappers, RakshaNet Shield orchestrates **5 specialized agents** sequentially, fusing LLM semantic reasoning, regex entity extraction, Levenshtein brand-impersonation detection, and live VirusTotal consensus into an explainable risk score and formal Police FIR.
+Unlike single-prompt wrappers, RakshaNet Shield orchestrates **5 specialized agents** around a central intelligence core, fusing OpenRouter LLM semantic reasoning, regex entity extraction, Levenshtein brand-impersonation detection, and live VirusTotal consensus into an explainable risk score and formal Police FIR.
 
-```mermaid
-flowchart LR
-    A["📥 Suspicious Input<br/>(SMS / URL / APK Hash)"] --> B["00 · EvidenceAnalysisAgent<br/>Sanitization & SHA-256 + VT File Lookup"]
-    B --> C["01 · TextAnalysisAgent<br/>OpenRouter LLM + Urgency/Threat NLP"]
-    C --> D["02 · EntityExtractionAgent<br/>UPI VPAs, +91 Phones, URLs, Crypto"]
-    D --> E["03 · URLThreatAgent<br/>Levenshtein Typosquatting + VirusTotal v3"]
-    E --> F["04 · RiskScoringAgent<br/>Weighted Risk Fusion (0–100)"]
-    F --> G["05 · ReportGenerationAgent<br/>Section 154 CrPC FIR PDF + 1930 Action"]
-```
+<p align="center">
+  <img src="docs/architecture-3d-orbits.svg" alt="RakshaNet Shield 5-Agent 3D Orbital Architecture" width="100%" />
+</p>
 
 ---
 
