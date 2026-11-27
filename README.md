@@ -73,7 +73,7 @@
 Unlike single-prompt wrappers, RakshaNet Shield orchestrates **5 specialized agents** around a central intelligence core, fusing OpenRouter LLM semantic reasoning, regex entity extraction, Levenshtein brand-impersonation detection, and live VirusTotal consensus into an explainable risk score and formal Police FIR.
 
 <p align="center">
-  <img src="docs/architecture-3d-orbits.svg" alt="RakshaNet Shield 5-Agent 3D Orbital Architecture" width="100%" />
+  <img src="architecture-3d-orbits.svg" alt="RakshaNet Shield 5-Agent 3D Orbital Architecture" width="100%" />
 </p>
 
 ---
