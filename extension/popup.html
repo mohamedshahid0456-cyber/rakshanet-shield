@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RakshaNet Shield</title>
+  <style>
+    body {
+      width: 350px;
+      margin: 0;
+      padding: 14px;
+      background: #090c16;
+      color: #f8fafc;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 15px;
+      background: linear-gradient(90deg, #00f0ff, #ff2e93);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .badge {
+      font-size: 10px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      font-weight: 700;
+    }
+    .card {
+      background: #121626;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+    }
+    .row-between {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .url {
+      font-size: 11px;
+      color: #94a3b8;
+      word-break: break-all;
+      margin-top: 4px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #ff2e93, #8b5cf6);
+      color: #fff;
+      font-weight: 700;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.5; cursor: wait; }
+    .toggle-btn {
+      width: auto;
+      padding: 5px 10px;
+      font-size: 11px;
+      border-radius: 999px;
+      background: #10b981;
+    }
+    .toggle-btn.off {
+      background: #475569;
+    }
+    .result {
+      margin-top: 10px;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .alerts-box {
+      max-height: 140px;
+      overflow-y: auto;
+      font-size: 11px;
+    }
+    .alert-item {
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .alert-item:last-child { border-bottom: none; }
+    .settings-row {
+      margin-top: 8px;
+      display: flex;
+      gap: 6px;
+    }
+    input {
+      flex: 1;
+      background: #0b0e18;
+      border: 1px solid rgba(255,255,255,0.15);
+      color: #fff;
+      border-radius: 8px;
+      padding: 6px 8px;
+      font-size: 11px;
+    }
+    .save-btn {
+      width: auto;
+      padding: 6px 10px;
+      font-size: 11px;
+      background: #1e293b;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand">🛡️ RakshaNet Shield</div>
+    <span class="badge">ALWAYS-ON</span>
+  </div>
+
+  <div class="card row-between">
+    <div>
+      <div style="font-size:11.5px;font-weight:700;">Live WhatsApp & Web Guard</div>
+      <div style="font-size:10px;color:#94a3b8;">Auto-scans incoming message links</div>
+    </div>
+    <button id="live-toggle" class="toggle-btn">ON</button>
+  </div>
+
+  <div class="card">
+    <div style="font-size:10px;font-weight:700;color:#cbd5e1;">ACTIVE TAB</div>
+    <div id="tab-url" class="url">Detecting...</div>
+  </div>
+
+  <button id="scan-btn">Scan Active Tab (AI + VirusTotal)</button>
+
+  <div id="result-box" class="card result" style="display:none;"></div>
+
+  <div class="card" style="margin-top:10px;">
+    <div class="row-between" style="margin-bottom:6px;">
+      <span style="font-size:10.5px;font-weight:700;color:#cbd5e1;">RECENT LIVE ALERTS</span>
+      <button id="clear-alerts" class="save-btn" style="padding:3px 7px;font-size:10px;">Clear</button>
+    </div>
+    <div id="alerts-list" class="alerts-box">
+      <div style="color:#64748b;">No threats detected yet.</div>
+    </div>
+  </div>
+
+  <div class="settings-row">
+    <input id="backend-input" type="text" placeholder="Backend URL (e.g. https://...)" />
+    <button id="save-backend" class="save-btn">Save</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

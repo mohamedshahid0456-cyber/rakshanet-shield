@@ -118,7 +118,7 @@ rakshanet-shield/
 │   ├── popup.html & popup.js    # One-click tab scanner UI
 ├── src/
 │   ├── components/
-│   │   ├── common/              # CyberShield3D, RiskDial, ThreatTicker, CursorParticles
+│   │   ├── common/              # PipelineTerminalVisualizer, OrbitalDefenseStatus, ThreatHeatmapMatrix, RiskDial, ThreatTicker, CursorParticles
 │   │   ├── layout/              # Touch-swipeable Navbar
 │   │   ├── modals/              # ExtensionSimulatorModal
 │   │   └── views/               # Landing, Dashboard, ReportScam, Assistant, Analytics, Community, ThreatRadar, ReportsCenter, Settings

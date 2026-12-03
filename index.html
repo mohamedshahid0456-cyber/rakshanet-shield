@@ -12,6 +12,21 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+      (function () {
+        try {
+          var savedMode = localStorage.getItem('rakshanet_mode');
+          var sysLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+          var mode = (savedMode === 'light' || savedMode === 'dark') ? savedMode : (sysLight ? 'light' : 'dark');
+          document.documentElement.setAttribute('data-mode', mode);
+          if (mode === 'dark') document.documentElement.classList.add('dark');
+          else document.documentElement.classList.remove('dark');
+
+          var savedTheme = localStorage.getItem('rakshanet_theme');
+          if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body class="bg-[#090A10] text-[#E2E8F0] antialiased selection:bg-[#FF2E93] selection:text-white overflow-x-hidden min-h-screen">
     <div id="root"></div>
